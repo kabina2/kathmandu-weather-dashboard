@@ -1,0 +1,76 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+}
+
+.dashboard {
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+}
+
+.weather-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 25px;
+  padding: 30px;
+  margin: 20px auto;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+  transition: background 0.5s ease;
+}
+
+.weather-icon i {
+  font-size: 70px;
+  margin-bottom: 20px;
+  transition: transform 0.5s ease;
+}
+
+.temp {
+  font-size: 50px;
+  margin: 0;
+}
+
+.desc {
+  font-size: 22px;
+  margin: 5px 0;
+}
+
+.wind {
+  font-size: 16px;
+}
+
+.last-updated {
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.hourly-forecast {
+  margin-top: 20px;
+}
+
+.forecast-container {
+  display: flex;
+  justify-content: space-between;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+
+.forecast-card {
+  background: rgba(255,255,255,0.1);
+  padding: 10px;
+  border-radius: 15px;
+  min-width: 70px;
+  margin-right: 10px;
+  text-align: center;
+}
+
+
+
